@@ -1,0 +1,30 @@
+# Employee Attrition Prediction using Machine Learning
+
+## Project Objective
+
+The objective of this project was to build a machine learning model capable of predicting employee attrition and identifying factors that contribute to employees leaving an organization.
+
+## Dataset
+
+The IBM HR Analytics Employee Attrition dataset was used for this project. The dataset contains 1,470 employee records with 35 features, including age, department, job role, monthly income, job satisfaction, and attrition status.
+
+## Methodology
+
+The project began with data loading and exploration to understand the dataset structure. Missing values and duplicate records were checked and found to be absent. Exploratory Data Analysis (EDA) was performed using various visualizations to identify patterns related to employee attrition.
+
+Categorical variables were encoded, and the data was split into training and testing sets. Feature scaling was applied before training machine learning models.
+
+## Models Used
+
+* Logistic Regression
+* Decision Tree
+* Random Forest
+* K-Nearest Neighbors (KNN)
+
+## Results
+
+The models were evaluated using accuracy, confusion matrix, and classification reports. Performance comparison helped identify the most effective model for predicting employee attrition.
+
+## Conclusion
+
+This project provided practical experience in data preprocessing, visualization, machine learning model development, and evaluation. The results demonstrate how predictive analytics can support HR departments in understanding and reducing employee attrition.
